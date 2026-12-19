@@ -10,3 +10,4 @@
 - videos/reel_05.mp4 (Reel, 2026-12-19)  <- most recent post, so the next run should post a poster
 - videos/doors/door_reel_2.mp4 (Door Reel, 2026-12-19)  <- most recent post (a door post), so the next run should NOT be a door post
 - posters/05_send_your_size.png (Poster, 2026-12-19)  <- most recent post (a poster, not a door post), so the next run should post a DOOR item (photo door1.jpg)
+- posters/door_01_grey.png (Door photo, 2026-12-19)  <- most recent post (a door post), so the next run should be an OLD REEL or poster. Door photos left: door_02..05, door1-3.jpg. NO reels from pictures; door_reel files deleted.
