@@ -23,3 +23,4 @@
 - 2026-12-19: door_e03/e04 colour-graded (warm tone, contrast, vignette via enhance_photo.py) before posting. AI image tool (Creative Claw) had 0 credits; Gemini needs owner's Chrome.
 - posters/info_01..03 (INFO posters: how to get a quotation / how to measure / what to tell us; JPG) 2026-12-19. Owner asked for 2-3 of these style. info_01 posted 2026-12-19 23:xx. info_02, info_03 in pool: use them as the POSTER slot (between reels), post JPG.
 - 2026-12-19: added door_f01..f06 (posters/door_f0*.jpg, finished clean front-view door photos from owner, branded, JPG). Add them to the DOOR pool (with door_e02-04, door1-3.jpg). Owner said 'use for future door promotions'. Also owner sent ~10 AI-render-looking door images (not used yet).
+- 2026-12-19: owner approved render-style door images: posters/door_g01..g09 (JPG, subline 'Pivot door design'). Add to DOOR pool. Never claim these are installed projects in captions; use neutral captions ('Pivot door design').
