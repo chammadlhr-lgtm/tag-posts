@@ -13,3 +13,4 @@
 - posters/door_01_grey.png (Door photo, 2026-12-19)  <- most recent post (a door post), so the next run should be an OLD REEL or poster. Door photos left: door_02..05, door1-3.jpg. NO reels from pictures; door_reel files deleted.
 - NOTE 2026-12-19: door_01..05 posters were made from RAW unedited site photos; owner said raw photos are reference only and must be edited first. Moved to unused_raw_door_posters/. Do NOT post them.
 - videos/reel_01.mp4 (Reel, 2026-12-19)  <- most recent post (not a door post), so the next run should post a DOOR item (door1.jpg etc.; raw door_0x posters are NOT allowed)
+- posters/door_e01_grey.png (EDITED door photo via Gemini + TAG branding) 2026-12-19 posting now. Door posters named door_eNN are the only door posters allowed (edited). Source: owner's photos, cleaned by Gemini in the owner's Chrome.
