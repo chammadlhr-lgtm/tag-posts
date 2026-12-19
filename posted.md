@@ -25,3 +25,4 @@
 - 2026-12-19: added door_f01..f06 (posters/door_f0*.jpg, finished clean front-view door photos from owner, branded, JPG). Add them to the DOOR pool (with door_e02-04, door1-3.jpg). Owner said 'use for future door promotions'. Also owner sent ~10 AI-render-looking door images (not used yet).
 - 2026-12-19: owner approved render-style door images: posters/door_g01..g09 (JPG, subline 'Pivot door design'). Add to DOOR pool. Never claim these are installed projects in captions; use neutral captions ('Pivot door design').
 - 2026-12-19: added INFO posters info_04_ask_the_expert_glass, info_05_which_window_suits, info_06_window_types (JPG). Use as POSTER slot alongside info_02/03. Content is generic/true only (no factory, thermal break or steel net claims: unverified).
+- posters/door_f01_walnut.jpg (Door photo, 2026-12-20 02:16 PKT) POSTED, media 18135948206505894  <- most recent post (a door post), so the next run should be an OLD REEL or poster.
