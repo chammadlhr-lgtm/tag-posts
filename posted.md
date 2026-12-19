@@ -20,3 +20,4 @@
 - posters/door_e04_grey.jpg (EDITED door, in pool, not yet posted). Owner said: NO photos with humans in them.
 - posters/07_sliding_doors.jpg (Poster, 2026-12-19) POSTED  <- most recent post (a poster, not a door post), so the next run should post a DOOR item (door_e02..e04 jpg, door1-3.jpg). Note: poster 05 was already posted earlier (12:11 UTC). Next new poster topics: glass railings, glass doors, measurement tips. Post JPG, not PNG.
 - posters/door_e02_cream.jpg (Door photo EDITED, 2026-12-19) POSTED  <- most recent post (a door post), so the next run should be an OLD REEL (reel_02 next, skip 14/21/25) or poster. Door pool left: door_e03, door_e04, door1-3.jpg.
+- 2026-12-19: door_e03/e04 colour-graded (warm tone, contrast, vignette via enhance_photo.py) before posting. AI image tool (Creative Claw) had 0 credits; Gemini needs owner's Chrome.
