@@ -9,3 +9,4 @@
 - 05_send_your_size.png, caption: "Planning new windows? Send us the width x height of your window opening and tell us the glass you want.\n📞 0321 4001777\n📍 Ghazi Road, Lahore\n#Lahore #AluminiumWindows #GlassWork #TAG"
 - videos/reel_05.mp4 (Reel, 2026-12-19)  <- most recent post, so the next run should post a poster
 - videos/doors/door_reel_2.mp4 (Door Reel, 2026-12-19)  <- most recent post (a door post), so the next run should NOT be a door post
+- posters/05_send_your_size.png (Poster, 2026-12-19)  <- most recent post (a poster, not a door post), so the next run should post a DOOR item (photo door1.jpg)
