@@ -18,3 +18,4 @@
 - posters/door_e02_cream.jpg (EDITED door, in pool, not yet posted)
 - posters/door_e03_grey.jpg (EDITED door, in pool, not yet posted)
 - posters/door_e04_grey.jpg (EDITED door, in pool, not yet posted). Owner said: NO photos with humans in them.
+- posters/07_sliding_doors.jpg (Poster, 2026-12-19) POSTED  <- most recent post (a poster, not a door post), so the next run should post a DOOR item (door_e02..e04 jpg, door1-3.jpg). Note: poster 05 was already posted earlier (12:11 UTC). Next new poster topics: glass railings, glass doors, measurement tips. Post JPG, not PNG.
