@@ -17,3 +17,4 @@
 - posters/door_e01_grey.jpg (Door photo EDITED, 2026-12-19) POSTED. DOOR POOL for door runs: posters/door_e*.jpg (post the JPG, PNG fails with Media Not Found) + videos/doors/door1-3.jpg. Never post raw door_0x posters.
 - posters/door_e02_cream.jpg (EDITED door, in pool, not yet posted)
 - posters/door_e03_grey.jpg (EDITED door, in pool, not yet posted)
+- posters/door_e04_grey.jpg (EDITED door, in pool, not yet posted). Owner said: NO photos with humans in them.
