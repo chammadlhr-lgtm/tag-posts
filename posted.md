@@ -7,3 +7,4 @@
 
 # Not yet posted (Instagram failed twice with 'Media Not Found' on 2026-12-19; try once more, if it fails again use a new poster instead)
 - 05_send_your_size.png, caption: "Planning new windows? Send us the width x height of your window opening and tell us the glass you want.\n📞 0321 4001777\n📍 Ghazi Road, Lahore\n#Lahore #AluminiumWindows #GlassWork #TAG"
+- videos/reel_05.mp4 (Reel, 2026-12-19)  <- most recent post, so the next run should post a poster
