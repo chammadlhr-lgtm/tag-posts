@@ -22,3 +22,4 @@
 - posters/door_e02_cream.jpg (Door photo EDITED, 2026-12-19) POSTED  <- most recent post (a door post), so the next run should be an OLD REEL (reel_02 next, skip 14/21/25) or poster. Door pool left: door_e03, door_e04, door1-3.jpg.
 - 2026-12-19: door_e03/e04 colour-graded (warm tone, contrast, vignette via enhance_photo.py) before posting. AI image tool (Creative Claw) had 0 credits; Gemini needs owner's Chrome.
 - posters/info_01..03 (INFO posters: how to get a quotation / how to measure / what to tell us; JPG) 2026-12-19. Owner asked for 2-3 of these style. info_01 posted 2026-12-19 23:xx. info_02, info_03 in pool: use them as the POSTER slot (between reels), post JPG.
+- 2026-12-19: added door_f01..f06 (posters/door_f0*.jpg, finished clean front-view door photos from owner, branded, JPG). Add them to the DOOR pool (with door_e02-04, door1-3.jpg). Owner said 'use for future door promotions'. Also owner sent ~10 AI-render-looking door images (not used yet).
